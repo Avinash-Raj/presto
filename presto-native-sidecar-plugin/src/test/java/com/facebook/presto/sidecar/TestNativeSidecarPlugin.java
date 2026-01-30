@@ -681,6 +681,10 @@ public class TestNativeSidecarPlugin
         assertQuerySucceeds(session, "SELECT * FROM (SELECT row_number() over(partition by orderstatus order by orderkey, orderstatus) rn, * from orders) WHERE rn = 1");
         assertQuerySucceeds(session, "WITH t AS (SELECT linenumber, row_number() over (partition by linenumber order by linenumber) as rn FROM lineitem) SELECT * FROM t WHERE rn = 1");
         assertQuerySucceeds(session, "SELECT row_number() OVER (PARTITION BY orderdate ORDER BY orderdate) FROM orders");
+
+        // Test dereference expression with array_least_frequent function
+        assertQuerySucceeds(session, "SELECT array_least_frequent(quantities) from orders_ex");
+        assertQuerySucceeds(session, "SELECT array_least_frequent(split(comment, ''), 5) from nation");
     }
 
     private String generateRandomTableName()
