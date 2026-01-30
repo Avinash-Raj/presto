@@ -1,0 +1,31 @@
+# Staging Branch Manifest
+# This file describes how this staging branch was created
+
+metadata:
+  generated_at: "2026-01-30T13:21:27Z"
+  target_repository: "Avinash-Raj/presto"
+  target_branch: "staging"
+  dated_branch: "staging_01-30-2026"
+
+base:
+  repository: "prestodb/presto"
+  branch: "master"
+  commit: "c012600fe6bfd0df69446774fc4c76f357c4a77d"
+  url: "https://github.com/prestodb/presto/tree/c012600fe6bfd0df69446774fc4c76f357c4a77d"
+
+merged_prs:
+  - number: 27057
+    commit: "a12177f37c409d48d7fb7af2ccd3578b6d016446"
+    author: "pramodsatya"
+    title: "fix(native): Fix Dereference expression index type in VeloxToPrestoExprConverter"
+    url: "https://github.com/prestodb/presto/pull/27057"
+  - number: 27054
+    commit: "5588f47cd10ce8d1ec3bf3b4c5cda12d4d291f4c"
+    author: "prashantgolash"
+    title: "feat: Session property to control file size for presto writer"
+    url: "https://github.com/prestodb/presto/pull/27054"
+  - number: 27052
+    commit: "f8821d420de105c3fc4a6b5006abed9d81a1b43f"
+    author: "Dilli-Babu-Godari"
+    title: "fix(connector): Java Scan operator raw input reported wrong"
+    url: "https://github.com/prestodb/presto/pull/27052"
