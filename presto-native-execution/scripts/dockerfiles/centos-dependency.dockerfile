@@ -19,12 +19,15 @@ ARG ARM_BUILD_TARGET
 # This defaults to 12.9 but can be overridden with a build arg
 ARG CUDA_VERSION
 
+ARG CURL_OPTIONS
+
 ENV PROMPT_ALWAYS_RESPOND=y
 ENV CC=/opt/rh/gcc-toolset-12/root/bin/gcc
 ENV CXX=/opt/rh/gcc-toolset-12/root/bin/g++
 ENV ARM_BUILD_TARGET=${ARM_BUILD_TARGET}
 ENV CUDA_VERSION=${CUDA_VERSION:-12.9}
 ENV UCX_VERSION="1.19.0"
+ENV CURL_OPTIONS=${CURL_OPTIONS:-""}
 
 RUN mkdir -p /scripts /velox/scripts
 COPY scripts /scripts
